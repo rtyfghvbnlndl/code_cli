@@ -1,0 +1,8 @@
+langchain==1.3.8
+langgraph==1.2.4
+langchain-openai==1.3.0
+langchain-mcp-adapters
+mcp-server-fetch
+rich
+pyyaml
+langfuse<3   # 必须 v2 匹配自托管 v2.88 服务端；v3/v4 走 OTEL 摄取，v2 服务端不认
